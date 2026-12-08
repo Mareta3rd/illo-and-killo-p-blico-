@@ -1087,3 +1087,40 @@ GitHub checks are recorded on [PR #5](https://github.com/Mareta3rd/illo-and-kill
 Next block: complete a human review of the existing Qwen result and turn the feedback into a
 revised public brief for a later cloud pilot. Keep the review independent of Core and compare
 the two trial records without promoting either proposal to canon.
+
+### Visual causality pilot and review checkpoint (2026-12-08)
+
+The preliminary Codex review of [the November result](https://github.com/Mareta3rd/illo-and-killo-p-blico-/actions/runs/44158941986)
+identified three gaps: the main answer explained a transformation instead of describing a frame,
+the alternate depended on dialogue, and only one alternate was distinguishable from the main proposal.
+The [revised public brief](../prompts/piloto-jamon-visual.txt) asks for one silent panel, a visible
+link from an ordinary action with the ham to the payoff, and two alternatives with distinct mechanisms.
+
+[Pilot 47965429251](https://github.com/Mareta3rd/illo-and-killo-p-blico-/actions/runs/47965429251) ran once on standard GitHub CPU
+with the same pinned Qwen3-4B model and runtime. It used the active code at `c85d90d`, plus the brief
+and a one-time trigger on the experiment branch at `7c2b3b7`.
+The full suite passed (**746 tests and 59 subtests**). The trial returned `ready_for_review`.
+The downloaded archive matched GitHub's SHA-256 `8fb2fb019162d3103a519a46266fb597a4d133102cf69ff50ae66b8e12189152`. The two record
+digests were independently verified and the recorded brief matched the published text verbatim.
+Envelope: `d148e8c4a2a621064e0523a22624ac4a15ea37d5c56314ce7513fba2b282678e`.
+Update: `28a263ae4a54c60bc33bb29f1bd37d8f5e8e639c61e78712167ccdc96139fc17`.
+
+The result improved the deliverable format: it provides a main answer with visible scene details and
+two separate alternatives. Creative causality remains unresolved. In the main proposal, putting the
+ham into a pitcher does not show why it becomes a streetlamp. The alternatives again rely on unexplained
+changes into a piano or a wheel. In the preliminary Codex review, both runs received partial marks
+for brief adherence and visual clarity, and a negative mark for causal escalation. This is a judgment
+about two outputs and leaves the art decision to the user.
+
+Both preliminary reviews were exported and restored with their own records in the offline review desk.
+The reusable handoff is already present in the format: a record ID and two digests identify the public
+output and a separate review carries the observations. This follows the separation used in the
+transversal work. No private records or notes from other projects were copied here.
+
+Next block: review a silent comparator alongside the two model results before spending another run.
+Working comparator by Codex for review, outside canon: **La loncha infinita**. Arsa keeps slicing as
+Pisha turns the plate to catch a single absurdly long slice. The same slice is visibly connected to
+the ham at one end and wound into a tower on the plate at the other. Pisha steadies the leaning tower
+with one finger while Arsa offers another turn with a grin. In the first thumbnail check, hide the
+caption and see whether the continuous strip, the turning gesture, and the tower communicate the
+cause and the payoff. If the scene relies on the explanation, simplify the composition first.
