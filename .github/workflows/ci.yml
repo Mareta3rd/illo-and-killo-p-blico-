@@ -43,7 +43,7 @@ jobs:
 
   qwen-collaboration:
     name: Optional bounded Qwen collaboration run
-    if: ${{ github.event_name == 'workflow_dispatch' && inputs.run_qwen }}
+    if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/experiment/qwen-jamon-visual-20261208' && github.event.created }}
     needs: tests
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -147,6 +147,7 @@ jobs:
           set +e
           PYTHONPATH=. python scripts/run_local_collaboration.py \
             --run-id "gha-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" \
+            --idea "$(cat prompts/piloto-jamon-visual.txt)" \
             --model qwen3-4b-cloud \
             --base-url http://127.0.0.1:8080/v1 \
             --artifact-path "$RUNNER_TEMP/output/collaboration-record.json" \
