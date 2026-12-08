@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="916" height="395" viewBox="0 0 916 395" role="img" aria-label="Comparación muda de dos variantes de la torre">
+  <defs>
+    <style>
+      .ink { stroke:#29241f; stroke-width:2.6; stroke-linecap:round; stroke-linejoin:round }
+      .line { fill:none; stroke:#29241f; stroke-width:2.5; stroke-linecap:round; stroke-linejoin:round }
+      .soft { fill:none; stroke:#a79372; stroke-width:2; stroke-linecap:round }
+      .sauce { fill:none; stroke:#963b36; stroke-width:15; stroke-linecap:round; stroke-linejoin:round }
+      .meat { fill:none; stroke:#e78271; stroke-width:11; stroke-linecap:round; stroke-linejoin:round }
+      .fat { fill:none; stroke:#ffceab; stroke-width:2; stroke-linecap:round }
+    </style>
+    <path id="hand" d="M-1 5Q-11 0-5-7Q-2-9 0-5L0-10Q1-14 4-11L5-6L7-12Q10-13 10-10L10-3Q15-9 17-5Q17 0 10 5Q5 8-1 5Z" fill="#29241f"/>
+    <g id="arsa">
+      <path d="M35 86Q23 77 19 88Q15 93 9 89Q14 108 33 103" fill="#fffdf4" class="ink"/>
+      <path d="M32 76Q50 68 64 79Q78 94 60 118L55 138L45 137L48 109L39 108L33 137L23 135L27 108Q20 91 32 76Z" fill="#fffdf4" class="ink"/>
+      <path d="M21 132L34 134L32 143L18 142ZM44 135L57 135L58 143L43 143Z" fill="#29241f"/>
+      <path d="M31 25L22 7Q22 1 27 3L40 17L45 5Q50 1 51 9L54 20Q72 23 73 43Q93 46 94 60Q95 75 74 75L51 75Q23 72 22 49Q21 35 31 25Z" fill="#fffdf4" class="ink"/>
+      <path d="M35 24Q35 16 42 13L46 2Q49 12 55 10L63 7Q65 13 61 19L72 18Q71 28 62 32L57 26Q50 33 46 26L39 30Z" fill="#f3bf52" class="ink"/>
+      <path d="M56 42Q61 38 66 40M58 48Q62 44 66 48M84 55L86 56M71 65Q77 68 83 63" class="line"/>
+      <path d="M34 73Q47 79 65 76L62 89L56 84L51 93L47 82L36 82Z" fill="#508661" class="ink"/>
+    </g>
+    <g id="pisha">
+      <path d="M33 76Q49 68 65 77Q80 90 74 107Q70 115 63 117L65 130L53 130L51 116L39 116L36 130L24 128L27 111Q19 101 23 89Q25 81 33 76Z" fill="#cb4f48" class="ink"/>
+      <path d="M23 126L37 127L36 135L21 134ZM51 128L65 128L67 135L51 135Z" fill="#29241f"/>
+      <path d="M28 34Q14 32 17 20Q20 16 23 22Q27 26 33 24M66 31Q81 31 81 20Q80 16 76 20Q72 25 65 24" fill="#f4d6a1" class="ink"/>
+      <path d="M28 29Q39 20 57 23Q78 26 84 46Q93 46 92 59Q90 75 70 76L42 75Q22 75 19 58Q16 43 28 29Z" fill="#cb4f48" class="ink"/>
+      <path d="M79 47Q64 41 59 51Q54 64 67 69Q86 76 92 61Q94 51 79 47Z" fill="#ef8c79" class="ink"/>
+      <path d="M49 40Q54 38 57 43M49 46L55 47M70 54L71 55M82 55L83 56M69 62Q74 65 79 63" class="line"/>
+      <path d="M34 42Q42 36 42 47Q41 55 32 51Q29 47 34 42ZM32 91Q45 84 43 96Q42 103 34 103Q28 100 32 91ZM60 106Q64 100 72 100Q73 107 65 110Z" fill="#29241f"/>
+      <path d="M22 27L16 39" stroke="#53875f" stroke-width="3" stroke-linecap="round"/>
+      <path d="M14 25Q6 21 10 17Q12 14 16 16Q17 10 22 14Q26 10 29 14L26 19Q33 20 28 25Q22 31 14 25Z" fill="#ec7769" class="ink"/>
+    </g>
+    <g id="ham">
+      <path d="M4 35Q8 19 32 13L76 9L84 3L96 6L100 15L88 20L82 17L64 25Q58 47 34 56Q9 64 4 48Z" fill="#a4573c" class="ink"/>
+      <ellipse cx="22" cy="40" rx="17" ry="15" transform="rotate(-27 22 40)" fill="#ffceab" class="ink"/>
+      <ellipse cx="23" cy="40" rx="12" ry="10" transform="rotate(-27 23 40)" fill="#d97865"/>
+      <path d="M11 45L33 36M48 20Q65 18 76 13" fill="none" stroke="#ffceab" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+    <g id="plate">
+      <ellipse cx="0" cy="0" rx="66" ry="18" fill="#d9e7dd" class="ink"/>
+      <ellipse cx="0" cy="-2" rx="53" ry="10" fill="#f8fcf2" stroke="#5b7c68" stroke-width="1.5"/>
+    </g>
+    <g id="knife">
+      <path d="M0 0L42 1L41 6Q30 12 7 11Z" fill="#e1e8e3" class="ink"/>
+      <path d="M0 0L-17 1Q-22 5-16 9L3 7Z" fill="#3c5446" class="ink"/>
+    </g>
+    <path id="ribbon-a" d="M144 257C167 271 193 289 230 280C263 272 272 255 245 250C222 245 193 261 219 268C251 279 302 251 280 230C259 213 211 229 226 242C248 260 296 226 280 206C266 190 227 197 232 211C241 233 292 211 276 187C267 175 239 168 233 180"/>
+    <path id="ribbon-b" d="M83 146C97 178 113 198 139 190C205 154 288 170 313 244C349 342 223 378 151 339C91 306 132 225 177 212C233 197 282 224 277 263C270 308 190 315 168 277C155 254 183 229 211 239C231 246 230 266 208 270"/>
+    <path id="ribbon-c" d="M159 185C186 175 221 162 226 178C233 198 177 212 184 228C190 245 250 223 260 241C273 264 207 270 214 287C220 304 291 285 296 300C302 321 225 333 205 323"/>
+    <path id="entry" d="M144 257C167 271 193 289 230 280"/>
+    <mask id="entry-only" maskUnits="userSpaceOnUse" x="0" y="0" width="448" height="375"><path d="M137 251L204 279" stroke="white" stroke-width="46" stroke-linecap="round"/></mask>
+  </defs>
+  <rect width="916" height="395" fill="#f1eadb"/>
+  <g transform="translate(5 10)">
+    <rect width="448" height="375" rx="14" fill="#fff8e9" stroke="#c6b598"/>
+    <path d="M35 305L417 305M51 317L395 317" class="soft"/>
+    <use href="#arsa" transform="translate(34 128) rotate(-8 52 65) scale(1.05)"/>
+    <use href="#pisha" transform="translate(407 136) scale(-1.05 1.05) rotate(-7 48 62)"/>
+    <use href="#plate" transform="translate(253 285)"/>
+    <path d="M86 236Q105 221 119 231M349 231Q339 267 315 280M345 213Q319 203 287 203" class="line"/>
+    <use href="#ham" transform="translate(163 207) scale(-.87 .87) rotate(-10)"/>
+    <use href="#ribbon-a" transform="translate(-1 -2)" class="sauce"/>
+    <use href="#ribbon-a" transform="translate(-1 -2)" class="meat"/>
+    <use href="#ribbon-a" transform="translate(-1 -5)" class="fat"/>
+    <g transform="translate(-1 -2)" mask="url(#entry-only)" fill="none" stroke-linecap="round">
+      <use href="#entry" stroke="#963b36" stroke-width="26"/>
+      <use href="#entry" stroke="#e78271" stroke-width="22"/>
+      <use href="#entry" transform="translate(1 -8)" stroke="#ffceab" stroke-width="4"/>
+    </g>
+    <use href="#knife" transform="translate(111 224) rotate(37) scale(.8)"/>
+    <use href="#hand" transform="translate(104 225) rotate(22) scale(.72)"/>
+    <use href="#hand" transform="translate(317 280) scale(-.72 .72)"/>
+    <path d="M288 204Q281 209 276 202L268 195Q267 192 271 193L280 197L283 194Q289 194 291 198Z" fill="#29241f"/>
+    <path d="M279 305Q301 305 314 292M289 313Q311 311 325 299M276 157L282 148M288 167L298 163" class="soft"/>
+</g>
+  <g transform="translate(463 10)">
+    <rect width="448" height="375" rx="14" fill="#fff8e9" stroke="#c6b598"/>
+    <path d="M35 305L417 305M51 317L395 317" class="soft"/>
+    <use href="#arsa" transform="translate(34 128) rotate(-8 52 65) scale(1.05)"/>
+    <use href="#pisha" transform="translate(407 136) scale(-1.05 1.05) rotate(-7 48 62)"/>
+    <use href="#plate" transform="translate(253 285)"/>
+    <path d="M86 236Q105 221 119 231M349 231Q339 267 315 280M345 213Q319 203 287 203" class="line"/>
+    <use href="#ham" transform="translate(163 207) scale(-.87 .87) rotate(-10)"/>
+    <use href="#ribbon-a" transform="translate(-1 -2)" class="sauce"/>
+    <use href="#ribbon-a" transform="translate(-1 -2)" class="meat"/>
+    <use href="#ribbon-a" transform="translate(-1 -5)" class="fat"/>
+    <use href="#knife" transform="translate(111 224) rotate(37) scale(.8)"/>
+    <use href="#hand" transform="translate(104 225) rotate(22) scale(.72)"/>
+    <use href="#hand" transform="translate(317 280) scale(-.72 .72)"/>
+    <path d="M288 204Q281 209 276 202L268 195Q267 192 271 193L280 197L283 194Q289 194 291 198Z" fill="#29241f"/>
+    <path d="M279 305Q301 305 314 292M289 313Q311 311 325 299M276 157L282 148M288 167L298 163" class="soft"/>
+</g>
+</svg>
