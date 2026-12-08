@@ -1143,3 +1143,25 @@ verified the guide and the existing import, export and restore path.
 
 Next action: run the blind thumbnail comparison. If A reads as a spring, widen just the exposed
 strip at the start of the tower and compare at the same size before a polished drawing or a model retry.
+
+### Creative generalization · controlled tower and new gags (2026-12-08)
+
+Started at synchronized `f9f3b40`. Intermediate checkpoint `25635ce` preserves the first
+comparison and graphic study. The original three-panel sheet remains byte-for-byte unchanged.
+The [silent tower pair](../gags/experiments/loncha-torre-comparacion.svg) changes only the
+visible strip into the tower. The [separate graphic study](../gags/experiments/loncha-torre-estudio-grafico.svg)
+uses the current model sheets and palette for the color and line pass.
+
+[Two new silent sketches and a third written idea](../gags/experiments/generalizacion-creativa.md)
+reuse role distribution, contrast and changes of reading seen in four archived pieces. The
+characters use the current references. The earlier Qwen records remain evidence of delivery
+and adherence, with creative judgment recorded separately. No fresh model call was needed.
+
+The existing review guide now asks for an observable clue appropriate to the mechanism. A
+physical gag needs its cause, a reveal needs a detail that changes the reading, and a character
+gag can turn on a pose or contrast. A central object is a check when the brief calls for one.
+The editable SVGs and the review guide were checked in Chrome.
+
+Next action: show the unlabeled tower pair at the same size to a reader without the brief,
+record their first description for each version, and choose whether to keep the widened strip.
+The new gags and the graphic study are still drafts and await independent art direction.

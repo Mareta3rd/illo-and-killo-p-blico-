@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="914" height="398" viewBox="0 0 914 398" role="img" aria-label="Dos pruebas mudas de Arsa y Pisha: una barca improvisada y un retrato ceremonial en un charco">
+  <defs>
+    <style>
+      .ink { stroke:#29241f; stroke-width:2.6; stroke-linecap:round; stroke-linejoin:round }
+      .line { fill:none; stroke:#29241f; stroke-width:2.5; stroke-linecap:round; stroke-linejoin:round }
+      .soft { fill:none; stroke:#a79372; stroke-width:2; stroke-linecap:round }
+      .sauce { fill:none; stroke:#963b36; stroke-width:15; stroke-linecap:round; stroke-linejoin:round }
+      .meat { fill:none; stroke:#e78271; stroke-width:11; stroke-linecap:round; stroke-linejoin:round }
+      .fat { fill:none; stroke:#ffceab; stroke-width:2; stroke-linecap:round }
+    </style>
+    <path id="hand" d="M-1 5Q-11 0-5-7Q-2-9 0-5L0-10Q1-14 4-11L5-6L7-12Q10-13 10-10L10-3Q15-9 17-5Q17 0 10 5Q5 8-1 5Z" fill="#29241f"/>
+    <g id="arsa">
+      <path d="M35 86Q23 77 19 88Q15 93 9 89Q14 108 33 103" fill="#fffdf4" class="ink"/>
+      <path d="M32 76Q50 68 64 79Q78 94 60 118L55 138L45 137L48 109L39 108L33 137L23 135L27 108Q20 91 32 76Z" fill="#fffdf4" class="ink"/>
+      <path d="M21 132L34 134L32 143L18 142ZM44 135L57 135L58 143L43 143Z" fill="#29241f"/>
+      <path d="M31 25L22 7Q22 1 27 3L40 17L45 5Q50 1 51 9L54 20Q72 23 73 43Q93 46 94 60Q95 75 74 75L51 75Q23 72 22 49Q21 35 31 25Z" fill="#fffdf4" class="ink"/>
+      <path d="M35 24Q35 16 42 13L46 2Q49 12 55 10L63 7Q65 13 61 19L72 18Q71 28 62 32L57 26Q50 33 46 26L39 30Z" fill="#f3bf52" class="ink"/>
+      <path d="M56 42Q61 38 66 40M58 48Q62 44 66 48M84 55L86 56M71 65Q77 68 83 63" class="line"/>
+      <path d="M34 73Q47 79 65 76L62 89L56 84L51 93L47 82L36 82Z" fill="#508661" class="ink"/>
+    </g>
+    <g id="pisha">
+      <path d="M33 76Q49 68 65 77Q80 90 74 107Q70 115 63 117L65 130L53 130L51 116L39 116L36 130L24 128L27 111Q19 101 23 89Q25 81 33 76Z" fill="#cb4f48" class="ink"/>
+      <path d="M23 126L37 127L36 135L21 134ZM51 128L65 128L67 135L51 135Z" fill="#29241f"/>
+      <path d="M28 34Q14 32 17 20Q20 16 23 22Q27 26 33 24M66 31Q81 31 81 20Q80 16 76 20Q72 25 65 24" fill="#f4d6a1" class="ink"/>
+      <path d="M28 29Q39 20 57 23Q78 26 84 46Q93 46 92 59Q90 75 70 76L42 75Q22 75 19 58Q16 43 28 29Z" fill="#cb4f48" class="ink"/>
+      <path d="M79 47Q64 41 59 51Q54 64 67 69Q86 76 92 61Q94 51 79 47Z" fill="#ef8c79" class="ink"/>
+      <path d="M49 40Q54 38 57 43M49 46L55 47M70 54L71 55M82 55L83 56M69 62Q74 65 79 63" class="line"/>
+      <path d="M34 42Q42 36 42 47Q41 55 32 51Q29 47 34 42ZM32 91Q45 84 43 96Q42 103 34 103Q28 100 32 91ZM60 106Q64 100 72 100Q73 107 65 110Z" fill="#29241f"/>
+      <path d="M22 27L16 39" stroke="#53875f" stroke-width="3" stroke-linecap="round"/>
+      <path d="M14 25Q6 21 10 17Q12 14 16 16Q17 10 22 14Q26 10 29 14L26 19Q33 20 28 25Q22 31 14 25Z" fill="#ec7769" class="ink"/>
+    </g>
+  </defs>
+  <rect width="914" height="398" fill="#eee7d7"/>
+  <g transform="translate(9 9)">
+    <rect width="444" height="380" rx="14" fill="#fff8e9" stroke="#c6b598"/>
+    <path d="M37 289Q62 260 111 247Q184 211 251 222Q351 210 408 263Q429 288 394 317Q377 353 246 353Q105 365 47 328Q25 311 37 289Z" fill="#bee1d9"/>
+    <path d="M52 302Q89 284 125 288M278 319Q332 328 386 304M56 324Q92 335 128 333" fill="none" stroke="#659c8e" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M103 257Q148 291 219 291Q305 291 356 247Q343 296 289 320Q214 350 153 319Q122 299 103 257Z" fill="#277863" class="ink"/>
+    <path d="M103 257Q165 287 220 278Q298 280 356 247Q331 294 273 302Q173 329 103 257Z" fill="#75ad83" class="ink"/>
+    <path d="M118 270L155 315M166 292L209 327M231 302L229 333M300 291L287 319" fill="none" stroke="#225c4e" stroke-width="2.6"/>
+    <use href="#pisha" transform="translate(136 128) rotate(-8 48 62) scale(.98)"/>
+    <use href="#arsa" transform="translate(328 130) rotate(5 -30 80) scale(-.94 .94)"/>
+    <path d="M209 226Q231 248 231 276Q232 291 243 291Q251 291 252 280" fill="none" stroke="#29241f" stroke-width="3.1" stroke-linecap="round"/>
+    <path d="M178 219Q194 225 212 235M183 227Q199 243 219 246M283 217Q293 227 301 245M274 222Q290 245 309 252" class="line"/>
+    <use href="#hand" transform="translate(207 234) rotate(16) scale(.65)"/>
+    <use href="#hand" transform="translate(216 244) rotate(31) scale(.63)"/>
+    <path d="M345 309L288 221" fill="none" stroke="#604135" stroke-width="6" stroke-linecap="round"/>
+    <path d="M344 305Q354 299 365 308Q377 320 367 333Q357 339 344 327Q337 317 344 305Z" fill="#cb835e" class="ink"/>
+    <use href="#hand" transform="translate(301 244) rotate(55) scale(.68)"/>
+    <use href="#hand" transform="translate(307 251) rotate(82) scale(.66)"/>
+    <path d="M379 313L390 305M381 333L395 339M368 259Q387 249 382 235" fill="none" stroke="#4f8e80" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(461 9)">
+    <rect width="444" height="380" rx="14" fill="#fff8e9" stroke="#c6b598"/>
+    <path d="M92 310Q135 285 190 288Q236 284 274 295Q335 287 371 314Q386 338 344 350Q288 364 226 354Q129 363 91 339Q72 327 92 310Z" fill="#b38e63"/>
+    <path d="M125 333Q147 340 166 335M314 334Q334 334 351 326M187 349L208 348M111 300L99 293M344 300L357 291" fill="none" stroke="#78583e" stroke-width="2.6" stroke-linecap="round"/>
+    <rect x="98" y="106" width="254" height="171" rx="7" fill="#e1ead4"/>
+    <use href="#arsa" transform="translate(110 126) scale(1.43)"/>
+    <use href="#pisha" transform="translate(334 132) scale(-1.39 1.39)"/>
+    <path d="M158 241Q140 225 107 220M285 245Q310 228 345 223" class="line"/>
+    <path d="M129 309Q140 300 155 313L165 330Q143 337 126 329ZM172 309Q187 306 191 320L194 332Q178 341 167 330ZM244 307Q256 305 270 320L277 335Q259 341 242 331ZM283 307Q298 306 307 319L309 332Q300 339 282 330Z" fill="#8a6147"/>
+    <path d="M104 116H345V267H104ZM91 103V280H358V103Z" fill="#ce9151" fill-rule="evenodd" class="ink"/>
+    <path d="M98 109H351M98 274H351" fill="none" stroke="#f4c783" stroke-width="2.4"/>
+    <use href="#hand" transform="translate(107 220) rotate(102) scale(.72)"/>
+    <use href="#hand" transform="translate(345 223) rotate(-98) scale(.72)"/>
+  </g>
+</svg>

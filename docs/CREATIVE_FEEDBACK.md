@@ -84,3 +84,9 @@ seen the brief. Ask what they see and what causes the payoff before explaining
 the intent. Keep their wording, retain the previous version, and change one
 visible element at a time. This adapts the thumbnail and versioning practice
 from the visual workshop. See the [jamón study](../gags/experiments/loncha-infinita.md).
+
+Choose the check to fit the joke. For a physical gag, follow the visible cause
+to the consequence. For misdirection, look for the clue that changes the first
+reading. For character comedy, check what the poses and expressions reveal.
+Ask whether a prop is essential only when it is meant to carry the payoff.
+See the [composition and mechanism trials](../gags/experiments/generalizacion-creativa.md).

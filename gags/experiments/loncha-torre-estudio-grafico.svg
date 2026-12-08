@@ -46,8 +46,6 @@
     <path id="ribbon-a" d="M144 257C167 271 193 289 230 280C263 272 272 255 245 250C222 245 193 261 219 268C251 279 302 251 280 230C259 213 211 229 226 242C248 260 296 226 280 206C266 190 227 197 232 211C241 233 292 211 276 187C267 175 239 168 233 180"/>
     <path id="ribbon-b" d="M83 146C97 178 113 198 139 190C205 154 288 170 313 244C349 342 223 378 151 339C91 306 132 225 177 212C233 197 282 224 277 263C270 308 190 315 168 277C155 254 183 229 211 239C231 246 230 266 208 270"/>
     <path id="ribbon-c" d="M159 185C186 175 221 162 226 178C233 198 177 212 184 228C190 245 250 223 260 241C273 264 207 270 214 287C220 304 291 285 296 300C302 321 225 333 205 323"/>
-    <path id="entry" d="M144 257C167 271 193 289 230 280"/>
-    <mask id="entry-only" maskUnits="userSpaceOnUse" x="0" y="0" width="448" height="375"><path d="M137 251L204 279" stroke="white" stroke-width="46" stroke-linecap="round"/></mask>
   </defs>
   <g>
     <rect width="448" height="375" rx="14" fill="#f7f1df" stroke="#d4c6a9"/>
@@ -61,11 +59,8 @@
     <use href="#ribbon-a" transform="translate(-1 -2)" class="sauce"/>
     <use href="#ribbon-a" transform="translate(-1 -2)" class="meat"/>
     <use href="#ribbon-a" transform="translate(-1 -5)" class="fat"/>
-    <g transform="translate(-1 -2)" mask="url(#entry-only)" fill="none" stroke-linecap="round">
-      <use href="#entry" stroke="#963b36" stroke-width="26"/>
-      <use href="#entry" stroke="#e78271" stroke-width="22"/>
-      <use href="#entry" transform="translate(1 -8)" stroke="#ffceab" stroke-width="4"/>
-    </g>
+    <path d="M140 250C165 258 188 277 216 277L228 278C205 290 174 288 141 263Q136 260 140 250Z" fill="#e78271" stroke="#963b36" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M141 253C166 261 189 279 209 279" fill="none" stroke="#ffceab" stroke-width="3" stroke-linecap="round"/>
     <use href="#knife" transform="translate(111 224) rotate(37) scale(.8)"/>
     <use href="#hand" transform="translate(104 225) rotate(22) scale(.72)"/>
     <use href="#hand" transform="translate(317 280) scale(-.72 .72)"/>
