@@ -57,3 +57,30 @@ derived from the current semantic Gag 001 documentation. The memory is
 deliberately small and authoritative. Historical images are not automatically
 converted into creative rules; they should be extracted deliberately and
 revalidated before being promoted into the creative memory.
+
+## Manual review of a visual gag
+
+Use the existing [review desk](../tools/revision-colaboracion.html) when a run
+produces a collaboration record. Use three independent judgments:
+
+- **Technical quality** checks record integrity, required fields and provenance.
+  A valid record makes the proposal reviewable.
+- **Brief adherence** checks the requested object, format and distinct alternatives.
+  Mentions and counts alone do not show creative quality.
+- **Artistic quality** checks the mute frame at thumbnail size. Identify who
+  acts, the visible clue that joins the act to the payoff, and how the other
+  character participates. Cover the title, dialogue and explanation first.
+  If the object can be removed or replaced by an arbitrary prop, revise its
+  role. For a surreal mechanism, find the visual cue that makes the change
+  feel earned. Reuse this check for feedback, without treating it as a score.
+
+Save the review separately. For a revision, pass forward a specific observation
+and the smallest useful change: for example, “the viewer loses the strip between
+the ham and the tower; keep that contour visible.” Compare the revision using
+the same check before requesting a fresh generation.
+
+For a shortlist, show the unlabeled studies at one size to a reader who has not
+seen the brief. Ask what they see and what causes the payoff before explaining
+the intent. Keep their wording, retain the previous version, and change one
+visible element at a time. This adapts the thumbnail and versioning practice
+from the visual workshop. See the [jamón study](../gags/experiments/loncha-infinita.md).

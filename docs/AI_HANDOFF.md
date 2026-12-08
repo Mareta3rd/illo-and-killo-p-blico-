@@ -1124,3 +1124,22 @@ the ham at one end and wound into a tower on the plate at the other. Pisha stead
 with one finger while Arsa offers another turn with a grin. In the first thumbnail check, hide the
 caption and see whether the continuous strip, the turning gesture, and the tower communicate the
 cause and the payoff. If the scene relies on the explanation, simplify the composition first.
+
+### La loncha infinita · composition checkpoint (2026-12-08)
+
+Started from synchronized `b350e93` and independently verified the envelope and update
+SHA-256 digests of both earlier Qwen records and their saved review references.
+[Three silent composition studies](../gags/experiments/loncha-infinita.svg) now compare a
+stack, a top-down spill and a descending fold. The [comparison note](../gags/experiments/loncha-infinita.md)
+records the thumbnail review and compares technical quality, brief adherence and artistic quality
+separately. A is the working candidate because the strip shows the cause and Pisha's finger and
+turning gesture carry the payoff. Independent art review is pending. No new generation was needed.
+
+The existing offline review desk now includes a short visual review guide. The creative feedback
+documentation adds the comparison procedure: show unlabeled studies, collect the first reading,
+change one visible variable and retain both versions. This adapts the visual workshop method without
+moving any project data or adding software layers. Browser checks rendered all three studies and
+verified the guide and the existing import, export and restore path.
+
+Next action: run the blind thumbnail comparison. If A reads as a spring, widen just the exposed
+strip at the start of the tower and compare at the same size before a polished drawing or a model retry.
